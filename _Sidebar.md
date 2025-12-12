@@ -13,7 +13,7 @@ Metadata Viewer • Editor • Analyzer
 ---
 
 ## 📝 Metadata Handling
-- [🔍 Understanding Metadata Formats (EXIF / IPTC / XMP)](Metadata-Formats)
+- [🔍 Understanding Metadata Formats (EXIF / IPTC / XMP)](Metadata-Format)
 - [🛠 Editing Metadata](Editing-Metadata)
 - [🗑 Deleting Rows & Adding New Keys](Row-Management)
 - [🌐 Opening Files From URL](Open-From-URL)
