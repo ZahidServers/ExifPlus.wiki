@@ -11,7 +11,7 @@ Thanks for your interest in contributing! We welcome bug reports, feature reques
    ```bash
    git clone https://github.com/<your-username>/ExifPlus.git
    cd ExifPlus
-````
+   ````
 
 3. Create a branch:
 
